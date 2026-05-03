@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Landing page Program Makan Bergizi Gratis oleh Badan Gizi Nasional dengan informasi target, statistik, monitoring, dan berita program.">
+    <meta name="theme-color" content="#071e49">
+    <title>Makan Bergizi Gratis | Badan Gizi Nasional</title>
+    <link rel="preload" href="assets/logo-bgn.png" as="image">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <div class="intro-screen" data-intro role="status" aria-live="polite">
+        <div class="intro-card">
+            <div class="intro-logo">
+                <img src="assets/logo-bgn.png" alt="Logo Badan Gizi Nasional" width="104" height="104">
+            </div>
+            <h1>Makan Bergizi Gratis</h1>
+            <p>Program pemenuhan gizi nasional untuk generasi Indonesia yang lebih sehat, kuat, dan cerdas.</p>
+            <div class="intro-progress" aria-hidden="true"><span></span></div>
+        </div>
+    </div>
+
+    <header class="site-header" data-header>
+        <div class="container nav-shell">
+            <a class="brand" href="#dashboard" aria-label="Badan Gizi Nasional - Makan Bergizi Gratis">
+                <span class="brand-mark">
+                    <img src="assets/logo-bgn.png" alt="Logo BGN" width="46" height="46">
+                </span>
+                <span class="brand-text">
+                    <span class="brand-title">Makan Bergizi Gratis</span>
+                    <span class="brand-subtitle">Badan Gizi Nasional</span>
+                </span>
+            </a>
+
+            <button class="menu-toggle" type="button" data-menu-toggle aria-label="Buka menu navigasi" aria-expanded="false">
+                <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+                    <path d="M4 7h16"></path>
+                    <path d="M4 12h16"></path>
+                    <path d="M4 17h16"></path>
+                </svg>
+            </button>
+
+            <nav class="main-nav" aria-label="Navigasi utama">
+                <a class="nav-link is-active" href="#dashboard" data-nav-link>Dashboard</a>
+                <a class="nav-link" href="#tentang" data-nav-link>Tentang</a>
+                <a class="nav-link" href="#statistik" data-nav-link>Statistik</a>
+                <a class="nav-link" href="#target" data-nav-link>Target</a>
+                <a class="nav-link" href="#berita" data-nav-link>Berita</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a class="login-link" href="#login">Login</a>
+                <a class="btn btn-primary" href="#lapor" data-hover>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z"></path>
+                        <path d="M8 10h8"></path>
+                        <path d="M8 14h5"></path>
+                    </svg>
+                    Tanya / Lapor
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero" id="dashboard" data-section>
+            <div class="hero-media" aria-hidden="true">
+                <!-- Ganti daftar URL pada data-images untuk mengatur gambar hero yang berganti otomatis. -->
+                <img
+                    src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=2200&q=82"
+                    data-rotating-image
+                    data-images="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=2200&q=82,https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=2200&q=82,https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=2200&q=82,https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=2200&q=82"
+                    alt=""
+                    loading="eager">
+            </div>
+
+            <div class="container">
+                <div class="hero-content reveal" data-reveal>
+                    <div class="hero-badge"><span class="pulse-dot"></span> Program Strategis Nasional</div>
+                    <h1>Makan Bergizi Gratis untuk <span>Indonesia</span> yang Lebih Kuat</h1>
+                    <p>Mewujudkan generasi emas Indonesia melalui pemenuhan gizi seimbang bagi pelajar, anak usia dini, ibu hamil, dan kelompok prioritas di seluruh penjuru negeri.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#target" data-hover>
+                            Lihat Target
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                        </a>
+                        <a class="btn btn-light" href="#tentang" data-hover>Pelajari Program</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-stat-strip" aria-label="Ringkasan program">
+                <div class="hero-mini-stat">
+                    <strong>12.5 Juta+</strong>
+                    <span>Siswa terlayani secara bertahap</span>
+                </div>
+                <div class="hero-mini-stat">
+                    <strong>38 Provinsi</strong>
+                    <span>Cakupan nasional Indonesia</span>
+                </div>
+                <div class="hero-mini-stat">
+                    <strong>820+ Kcal</strong>
+                    <span>Standar energi per porsi</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-soft" id="tentang" data-section>
+            <div class="container split-grid">
+                <div class="split-copy reveal-left" data-reveal>
+                    <span class="eyebrow">Tentang Program</span>
+                    <h2>Membangun fondasi kecerdasan generasi penerus bangsa.</h2>
+                    <p>Program Makan Bergizi Gratis adalah komitmen pemenuhan gizi yang dirancang untuk mengurangi risiko stunting, meningkatkan konsentrasi belajar, dan menguatkan ekosistem pangan lokal.</p>
+                    <ul class="check-list">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"></path></svg>
+                            Bahan pangan lokal sebagai prioritas rantai pasok.
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"></path></svg>
+                            Menu disusun mengikuti standar gizi dan higienitas.
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"></path></svg>
+                            Mendorong partisipasi UMKM, koperasi, dan dapur daerah.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="split-media reveal-right" data-reveal>
+                    <div class="rounded-photo">
+                        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1000&q=82" alt="Pelajar membaca dan belajar bersama di lingkungan sekolah" loading="lazy">
+                    </div>
+                    <div class="floating-proof">
+                        <div class="proof-icon">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="8" r="6"></circle>
+                                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <span>Kualitas Terjamin</span>
+                            <strong>Standar higienitas dan gizi terukur</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section visual-section" aria-labelledby="visual-title">
+            <div class="container">
+                <div class="section-head reveal" data-reveal>
+                    <span class="eyebrow">Dokumentasi Visual</span>
+                    <h2 id="visual-title">Contoh suasana program yang bisa diganti dengan dokumentasi asli.</h2>
+                    <p>Semua gambar di area ini memakai Unsplash sebagai placeholder. Saat aset resmi tersedia, cukup ganti nilai `src` pada setiap gambar.</p>
+                </div>
+
+                <div class="visual-grid">
+                    <article class="visual-feature reveal-left" data-reveal data-hover>
+                        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=82" alt="Kelompok pelajar berdiskusi di lingkungan sekolah" loading="lazy">
+                        <div class="visual-caption">
+                            <span>Peserta Didik</span>
+                            <h3>Lingkungan belajar yang aktif dan sehat.</h3>
+                        </div>
+                    </article>
+
+                    <div class="visual-stack reveal-right" data-reveal>
+                        <article class="visual-card" data-hover>
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=760&q=82" alt="Contoh piring makanan bergizi seimbang" loading="lazy">
+                            <div>
+                                <span>Menu MBG</span>
+                                <h3>Komposisi makan bergizi seimbang.</h3>
+                            </div>
+                        </article>
+
+                        <article class="visual-card" data-hover>
+                            <img src="https://images.unsplash.com/photo-1556910103-1c02745a872f?auto=format&fit=crop&w=760&q=82" alt="Contoh dapur produksi makanan higienis" loading="lazy">
+                            <div>
+                                <span>Dapur Produksi</span>
+                                <h3>Ruang kerja bersih untuk pengolahan pangan.</h3>
+                            </div>
+                        </article>
+
+                        <article class="visual-card" data-hover>
+                            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=760&q=82" alt="Relawan menyiapkan paket pangan" loading="lazy">
+                            <div>
+                                <span>Distribusi</span>
+                                <h3>Koordinasi penyaluran sampai titik layanan.</h3>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="statistik" data-section>
+            <div class="container">
+                <div class="section-head reveal" data-reveal>
+                    <span class="eyebrow">Dampak & Data</span>
+                    <h2>Transparansi penyaluran nutrisi untuk layanan yang merata dan tepat sasaran.</h2>
+                    <p>Indikator berikut dapat Anda ganti dengan data aktual dari dashboard atau API internal saat website masuk tahap integrasi.</p>
+                </div>
+
+                <div class="stats-grid">
+                    <article class="stat-card reveal" data-reveal data-hover>
+                        <div class="stat-icon blue">
+                            <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3><span data-count="12.5" data-decimals="1" data-suffix=" Juta+">0 Juta+</span></h3>
+                        <p>Siswa Terlayani</p>
+                        <div class="progress" style="--value: 75%; --bar: var(--bgn-blue);" data-progress><span></span></div>
+                        <div class="stat-foot">Target tahap nasional</div>
+                    </article>
+
+                    <article class="stat-card reveal" data-reveal data-hover>
+                        <div class="stat-icon green">
+                            <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <h3><span data-count="38" data-suffix="">0</span></h3>
+                        <p>Provinsi Terjangkau</p>
+                        <div class="progress" style="--value: 100%; --bar: var(--bgn-green);" data-progress><span></span></div>
+                        <div class="stat-foot">Seluruh Indonesia</div>
+                    </article>
+
+                    <article class="stat-card reveal" data-reveal data-hover>
+                        <div class="stat-icon gold">
+                            <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 2v4"></path>
+                                <path d="M8.5 6h7"></path>
+                                <path d="M16 10a4 4 0 1 1-8 0"></path>
+                                <path d="M5 22h14"></path>
+                            </svg>
+                        </div>
+                        <h3><span data-count="820" data-suffix="+">0+</span></h3>
+                        <p>Kcal Per Porsi</p>
+                        <div class="progress" style="--value: 88%; --bar: var(--bgn-gold);" data-progress><span></span></div>
+                        <div class="stat-foot">Acuan standar gizi</div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section target-section" id="target" data-section>
+            <div class="container">
+                <div class="target-heading reveal" data-reveal>
+                    <span class="eyebrow">Target Penerima</span>
+                    <h2>Fokus penyaluran berdasarkan kebutuhan gizi dan tahap tumbuh kembang.</h2>
+                    <p>Susunan target ini dibuat agar mudah dikembangkan menjadi kartu dinamis dari database program.</p>
+                </div>
+
+                <div class="target-grid">
+                    <article class="target-card reveal" data-reveal data-hover>
+                        <div class="target-icon">
+                            <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M9 12h6"></path>
+                                <path d="M12 9v6"></path>
+                                <path d="M20 21a8 8 0 1 0-16 0"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <h3>PAUD & TK</h3>
+                        <p>Pencegahan stunting sejak usia emas perkembangan anak.</p>
+                    </article>
+
+                    <article class="target-card reveal" data-reveal data-hover>
+                        <div class="target-icon">
+                            <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 8a6 6 0 1 0-12 0c0 7 6 13 6 13s6-6 6-13Z"></path>
+                                <circle cx="12" cy="8" r="2"></circle>
+                            </svg>
+                        </div>
+                        <h3>Sekolah Dasar</h3>
+                        <p>Pemenuhan kalori seimbang untuk konsentrasi dan aktivitas harian.</p>
+                    </article>
+
+                    <article class="target-card reveal" data-reveal data-hover>
+                        <div class="target-icon">
+                            <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="m22 10-10-5-10 5 10 5 10-5Z"></path>
+                                <path d="M6 12v5c3 2 9 2 12 0v-5"></path>
+                            </svg>
+                        </div>
+                        <h3>SMP & SMA/SMK</h3>
+                        <p>Dukungan nutrisi makro dan mikro untuk masa pubertas dan belajar lanjut.</p>
+                    </article>
+
+                    <article class="target-card reveal" data-reveal data-hover>
+                        <div class="target-icon">
+                            <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 3c-3.3 0-6 2.7-6 6 0 5 6 12 6 12s6-7 6-12c0-3.3-2.7-6-6-6Z"></path>
+                                <path d="M9 9h6"></path>
+                                <path d="M12 6v6"></path>
+                            </svg>
+                        </div>
+                        <h3>Ibu Hamil & Menyusui</h3>
+                        <p>Pendampingan gizi untuk ibu dan janin agar siklus gizi buruk terputus.</p>
+                    </article>
+                </div>
+
+                <div class="dashboard-panel reveal" data-reveal>
+                    <div class="dashboard-copy">
+                        <h2>Monitoring Real-Time</h2>
+                        <p>Pantau distribusi logistik, status dapur, kualitas bahan pangan, dan umpan balik penerima melalui dashboard transparansi publik.</p>
+                        <a class="btn btn-light" href="#statistik" data-hover>Buka Dashboard Statistik</a>
+                    </div>
+                    <div class="satisfaction-card" data-hover>
+                        <div class="satisfaction-head">
+                            <span>Tingkat Kepuasan</span>
+                            <span class="live-pill">LIVE</span>
+                        </div>
+                        <strong class="satisfaction-value">98.4%</strong>
+                        <div class="bar-chart" aria-label="Grafik kepuasan">
+                            <i style="height: 32%;"></i>
+                            <i style="height: 46%;"></i>
+                            <i style="height: 61%;"></i>
+                            <i style="height: 78%;"></i>
+                            <i style="height: 100%; background: var(--bgn-green);"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section quality">
+            <div class="container quality-grid">
+                <div class="photo-grid reveal-left" data-reveal>
+                    <div class="photo-tile">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=760&q=82" alt="Menu makan sehat dan bergizi" loading="lazy">
+                    </div>
+                    <div class="photo-tile">
+                        <img src="https://images.unsplash.com/photo-1556910103-1c02745a872f?auto=format&fit=crop&w=760&q=82" alt="Dapur produksi higienis" loading="lazy">
+                    </div>
+                    <div class="photo-tile">
+                        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=760&q=82" alt="Pelajar di kelas sebagai penerima program" loading="lazy">
+                    </div>
+                    <div class="photo-tile">
+                        <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=760&q=82" alt="Persiapan dan distribusi pangan" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="quality-copy reveal-right" data-reveal>
+                    <h2>Standar nutrisi dan higienitas tertinggi.</h2>
+                    <div class="feature-list">
+                        <article class="feature-item" data-hover>
+                            <div class="feature-icon">
+                                <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M11 20A7 7 0 0 1 4 13c0-4 3-7 8-7 3 0 6 1 8 3-1 2-2 5-2 8a7 7 0 0 1-7 3Z"></path>
+                                    <path d="M8 14c3-1 6-3 8-6"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Menu Berbasis Lokal</h3>
+                                <p>Mengutamakan bahan pangan lokal dari petani daerah untuk kesegaran maksimal dan perputaran ekonomi lokal.</p>
+                            </div>
+                        </article>
+
+                        <article class="feature-item" data-hover>
+                            <div class="feature-icon blue">
+                                <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path>
+                                    <path d="m9 12 2 2 4-4"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Pengawasan Ahli Gizi</h3>
+                                <p>Setiap siklus menu disusun dan diawasi oleh tim ahli gizi bersertifikat untuk memenuhi kecukupan makro dan mikro.</p>
+                            </div>
+                        </article>
+
+                        <article class="feature-item" data-hover>
+                            <div class="feature-icon gold">
+                                <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect width="7" height="7" x="3" y="3" rx="1"></rect>
+                                    <rect width="7" height="7" x="14" y="3" rx="1"></rect>
+                                    <rect width="7" height="7" x="3" y="14" rx="1"></rect>
+                                    <path d="M14 14h3v3"></path>
+                                    <path d="M21 14v7h-7"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Ketertelusuran Digital</h3>
+                                <p>Setiap kemasan dapat dilengkapi kode QR untuk memantau produksi, pengantaran, dan umpan balik kualitas.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="berita" data-section>
+            <div class="container">
+                <div class="news-head reveal" data-reveal>
+                    <div class="news-title">
+                        <span class="eyebrow">Berita & Pembaruan</span>
+                        <h2>Kabar terbaru dari lapangan.</h2>
+                    </div>
+                    <a class="btn btn-outline" href="https://www.bgn.go.id/news" target="_blank" rel="noopener" data-hover>
+                        Lihat Semua
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M7 17 17 7"></path>
+                            <path d="M7 7h10v10"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="news-grid">
+                    <article class="news-card reveal" data-reveal data-hover>
+                        <div class="news-media">
+                            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=82" alt="Kegiatan siswa di sekolah" loading="lazy">
+                        </div>
+                        <div class="news-body">
+                            <div class="news-meta"><span class="news-tag">Pembaruan</span><span>2 Mei 2026</span></div>
+                            <h3>Distribusi program diperluas ke sekolah prioritas.</h3>
+                            <p>Koordinasi dapur, sekolah, dan mitra daerah membantu mempercepat layanan di wilayah sasaran.</p>
+                        </div>
+                    </article>
+
+                    <article class="news-card reveal" data-reveal data-hover>
+                        <div class="news-media">
+                            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=900&q=82" alt="Relawan menyiapkan bahan makanan" loading="lazy">
+                        </div>
+                        <div class="news-body">
+                            <div class="news-meta"><span class="news-tag">Kesehatan</span><span>30 April 2026</span></div>
+                            <h3>Pentingnya protein dan variasi pangan lokal.</h3>
+                            <p>Menu harian dapat disesuaikan dengan komoditas daerah tanpa mengurangi standar gizi utama.</p>
+                        </div>
+                    </article>
+
+                    <article class="news-card reveal" data-reveal data-hover>
+                        <div class="news-media">
+                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=82" alt="Aktivitas pelaku usaha lokal" loading="lazy">
+                        </div>
+                        <div class="news-body">
+                            <div class="news-meta"><span class="news-tag">Ekonomi</span><span>26 April 2026</span></div>
+                            <h3>Rantai pasok lokal menguatkan ekonomi daerah.</h3>
+                            <p>Kolaborasi petani, koperasi, dan UMKM menjaga pasokan sekaligus membuka peluang kerja baru.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <a class="btn btn-primary report-float" href="#lapor" data-hover>
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z"></path>
+            <path d="M8 10h8"></path>
+            <path d="M8 14h5"></path>
+        </svg>
+        Tanya / Lapor
+    </a>
+
+    <footer class="site-footer" id="lapor">
+        <div class="container footer-shell">
+            <div class="footer-about">
+                <a class="brand" href="#dashboard" aria-label="Badan Gizi Nasional">
+                    <span class="brand-mark">
+                        <img src="assets/logo-bgn.png" alt="Logo BGN" width="46" height="46">
+                    </span>
+                    <span class="brand-text">
+                        <span class="brand-title">Badan Gizi Nasional</span>
+                        <span class="brand-subtitle">Makan Bergizi Gratis</span>
+                    </span>
+                </a>
+                <p>&copy; 2026 Badan Gizi Nasional. Landing page prototype production-ready untuk Program Makan Bergizi Gratis.</p>
+            </div>
+
+            <nav class="footer-links" aria-label="Navigasi footer">
+                <a href="https://www.bgn.go.id/" target="_blank" rel="noopener">Website BGN</a>
+                <a href="https://ppid.bgn.go.id/" target="_blank" rel="noopener">PPID</a>
+                <a href="https://bgn.lapor.go.id/" target="_blank" rel="noopener">SP4N Lapor</a>
+                <a href="https://mitra.bgn.go.id/" target="_blank" rel="noopener">Gabung Mitra</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
